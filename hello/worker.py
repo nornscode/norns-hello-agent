@@ -6,7 +6,7 @@ from norns import Norns, Agent, tool
 logging.basicConfig(level=logging.INFO, format="%(asctime)s %(name)s %(message)s")
 
 # Connect to the Norns runtime
-norns = Norns(os.environ.get("NORNS_URL", "http://localhost:4001"), api_key=os.environ["NORNS_API_KEY"])
+norns = Norns(os.environ.get("NORNS_URL", "http://localhost:4000"), api_key=os.environ["NORNS_API_KEY"])
 
 # Define tools
 @tool
