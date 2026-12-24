@@ -570,7 +570,7 @@ dependencies = [
 ]
 
 [package.metadata]
-requires-dist = [{ name = "norns-sdk", editable = "../norns-sdk-python" }]
+requires-dist = [{ name = "norns-sdk", specifier = ">=0.26" }]
 
 [[package]]
 name = "hf-xet"
@@ -1078,26 +1078,16 @@ wheels = [
 
 [[package]]
 name = "norns-sdk"
-version = "0.2.0"
-source = { editable = "../norns-sdk-python" }
+version = "0.26.0"
+source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "httpx" },
     { name = "litellm" },
     { name = "websockets" },
 ]
-
-[package.metadata]
-requires-dist = [
-    { name = "httpx", specifier = ">=0.27.0" },
-    { name = "litellm", specifier = ">=1.60.0" },
-    { name = "websockets", specifier = ">=12.0" },
-]
-
-[package.metadata.requires-dev]
-dev = [
-    { name = "pytest", specifier = ">=8.0" },
-    { name = "pytest-asyncio", specifier = ">=0.23" },
-    { name = "respx", specifier = ">=0.21" },
+sdist = { url = "https://files.pythonhosted.org/packages/58/72/25d8ab012de7ee2b2ec540af90f7af07c3dfbf40469875a29c2806dd8a14/norns_sdk-0.26.0.tar.gz", hash = "sha256:b0ee8cade5bf79daa9e3169ba5eedf029f819f463e5c818defbf016bc8f0c92b", size = 260842, upload-time = "2026-12-19T22:59:04.449Z" }
+wheels = [
+    { url = "https://files.pythonhosted.org/packages/76/15/1b3ae275f0e47f5660ed245e6d3349595ff11ca8cca421db6060b9f48b79/norns_sdk-0.26.0-py3-none-any.whl", hash = "sha256:8bcc6a85ce28898beb9c3ba2ebf924c34a987c3e9352171068c409b54175f57f", size = 59896, upload-time = "2026-12-19T22:59:03.264Z" },
 ]
 
 [[package]]

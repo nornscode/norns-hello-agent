@@ -6,7 +6,7 @@ from norns import NornsClient
 
 def main():
     client = NornsClient(
-        os.environ.get("NORNS_URL", "http://localhost:4001"),
+        os.environ.get("NORNS_URL", "http://localhost:4000"),
         api_key=os.environ["NORNS_API_KEY"],
     )
 
