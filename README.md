@@ -11,9 +11,13 @@ brew install nornscode/tap/nornsctl
 nornsctl dev up
 ```
 
-Both the worker and the client read `NORNS_API_KEY` (and optionally `NORNS_URL`,
-default `http://localhost:4000`); the worker also needs `ANTHROPIC_API_KEY`.
-Export them, or put them in a `.env` file (`.envrc` loads it under direnv).
+Run `nornsctl dev status` (or read the output of `nornsctl dev up`) to get the
+URL and API key. Both the worker and the client read `NORNS_API_KEY`; set
+`NORNS_API_KEY=<that key>` (and `NORNS_URL` only if the port is not 4000) in a
+`.env` file or export it. The worker also needs `ANTHROPIC_API_KEY`, which comes
+from the [Anthropic console](https://console.anthropic.com/). The code does not
+read `.env` itself; `.envrc` loads it under direnv (`direnv allow`), otherwise
+export the variables.
 
 Start the worker:
 
