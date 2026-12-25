@@ -8,7 +8,7 @@
 ## 2) Compatibility
 - [ ] Works with latest `norns-sdk-python`
 - [ ] Works with latest Norns main
-- [ ] Python version baseline matches SDK (`>=3.10`)
+- [ ] Python version baseline matches SDK (`>=3.11`)
 
 ## 3) Docs
 - [ ] README steps validated on clean machine
